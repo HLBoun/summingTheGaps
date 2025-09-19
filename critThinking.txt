@@ -1,0 +1,33 @@
+critThinking.txt
+
+Huthsady Legend Boun
+Professor Grace A. Comp
+CISP-2410-SVC Assembly/ComputerOrg
+18 September 2025
+
+
+Requirements:
+  *upload .asm 
+  *upload .lst
+  *upload copy of register window
+  *Assembly
+  *Array with elements of DWORD's 
+  *Write a loop
+  *indexed addressing
+  *sequenced in nondecreasing order
+  *example [0,2,5,9,10] returns --> 10
+
+
+First Thoughts:
+  *i dont know what .lst is
+  *this would take 5 seconds in cpp for me
+-but is kind of a big task in ASM 
+  *most of this i will learn as i go
+  
+
+Steps:
+  0.) At the top of the paper goes my name with the date 
+  1.) Establish the boiler plate code
+  2.) Make the needed array and variables
+  3.) Subtract the elements from each other
+  4.) then add them together
